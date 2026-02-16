@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: netbox-certchecker
+Version: 1.0
+Summary: Netbox plugin for checking the certificate expiration date
+Dynamic: summary
